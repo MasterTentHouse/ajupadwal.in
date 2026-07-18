@@ -1,1 +1,0 @@
-# ajupadwal.in
